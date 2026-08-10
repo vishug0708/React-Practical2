@@ -1,0 +1,23 @@
+body{
+    margin:0;
+    background:#f2f2f2;
+    font-family:Arial;
+}
+
+.title{
+    text-align:center;
+    margin-top:30px;
+}
+
+.card{
+    width:350px;
+    margin:20px auto;
+    padding:20px;
+    border-radius:10px;
+    background:white;
+    box-shadow:0 0 10px gray;
+}
+
+.card h2{
+    color:#0d6efd;
+}
